@@ -129,12 +129,11 @@ This page is a simplified implementation of the game [tetris](https://www.freete
 ## 2. Marking Criteria
 
 For each of sections, marks will be awarded according to the following criteria:
- * 75%: Providing the features and functionality required at least one of desktop, tablet, or mobile.
- * 15%: Ensuring responsiveness on desktop, tablet, mobile
+ * 80%: Providing the features and functionality required at least one of desktop, tablet, or mobile.
+ * 20%: Ensuring responsiveness on desktop, tablet, mobile
    * Desktop testing will be done on a `1800px` x `800px` viewport size
    * Tablet testing will be done on a `1200px` x `500px` viewport size
    * Mobile testing will be done on a `600px` x `500px` viewport size
- * 10%: Usability & accessibility
 
 ## 3. Submission
 
