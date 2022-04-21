@@ -1,6 +1,6 @@
 # COMP6080 Sample Exam
 
-For this exam you are provided with this public repostory (`exam-sample-spec`) that all students have access to. This repository contains the questions being asked. You will then also have your own [personal exam repository](https://cgi.cse.unsw.edu.au/~cs6080/redirect/?path=COMP6080/21T3/students/_/exam-sample) where you actually complete the work that will be submitted. The personal exam repo is where you actually commit and push your code.
+For this exam you are provided with this public repostory (`exam-sample-spec`) that all students have access to. This repository contains the questions being asked. You will then also have your own [personal exam repository](https://cgi.cse.unsw.edu.au/~cs6080/redirect/?path=COMP6080/22T1/students/_/exam-sample) where you actually complete the work that will be submitted. The personal exam repo is where you actually commit and push your code.
 
 ## 1. The Exam
 
@@ -10,7 +10,7 @@ You are to build a small single page application (with either ReactJS or Vanilla
 
 ### 1.2. Getting Started
 
-Please clone your [personal exam repository](https://cgi.cse.unsw.edu.au/~cs6080/redirect/?path=COMP6080/21T3/students/_/exam-sample).
+Please clone your [personal exam repository](https://cgi.cse.unsw.edu.au/~cs6080/redirect/?path=COMP6080/22T1/students/_/exam-sample).
 
 Run `yarn install` to install all relevant dependencies to start.
 
