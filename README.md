@@ -122,9 +122,7 @@ This page is a simplified implementation of the game [tetris](https://www.freete
 * If we don't specify a constraint, then you have discretion as to what to do, assuming it still ensures that your application is usable and accessible.
 * If a CSS property constraint is not specified (e.g. font size) then you are free to use whatever is reasonable and usable.
 * While we don't specify many requirements around usability and accessibility, you should take initiative to make your work both usable and accessible to gain the marks in that area.
-* You should ensure that your programs have been tested on one of the following two browsers:
-  * Locally, Google Chrome (various operating systems) version 85.XX
-  * On CSE machines, Chromium version 83.XX
+* You should ensure that your programs have been tested on the latest version of Google Chrome.
 
 ## 2. Marking Criteria
 
