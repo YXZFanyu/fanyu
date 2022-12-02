@@ -61,7 +61,7 @@ The numbers in brackets next to any items (e.g. "Make the page big (1)") describ
     * `X` should be filled with the number of games that the user has won since the very first usage, or since the reset was clicked last. (2)
     The value of `X` shall persist between loads by making use of a form of browser storage (e.g. `localstorage`). (2)
     * When `(reset)` (a button) is clicked, the counter `X` will be reset. (1)
-* When the app initially loads for the very first time (i.e. localstorage is empty), or when the reset button is pressed, the initial value of `X` (number of games won) should be set to the value returned when fetching the following URL: `https://cs6080.web.cse.unsw.edu.au/raw/data/info.json`. The payload at this URL will be in the format `{"score":5}` (5).
+* When the app initially loads for the very first time (i.e. localstorage is empty), or when the reset button is pressed, the initial value of `X` (number of games won) should be set to the value returned when fetching the following URL: `https://cgi.cse.unsw.edu.au/~cs6080/raw/data/info.json`. The payload at this URL will be in the format `{"score":5}` (5).
 
 #### 1.2.2. Game 1 - Blanko (18 marks)
 
