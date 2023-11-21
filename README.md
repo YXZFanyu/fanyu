@@ -36,7 +36,7 @@ The numbers in brackets next to any items (e.g. "Make the page big (1)") describ
   * Has a width that spans the full width of the viewport. (0.5)
   * Has property `position: fixed` such that no matter where the user scrolls the header is visible. (0.5)
   * Has a background colour of `#eeeeee`. (0.5)
-  * Contains a logo (`src/assets/logo.png`) that:
+  * Contains a logo (you can use any image you'd like!) that:
   	* Is in the top left corner of the header bar. (0.5)
   	* Has a margin of `15px` on all sides. (0.5)
   	* Has a size `50px` x `50px`. (0.5)
@@ -67,10 +67,23 @@ The numbers in brackets next to any items (e.g. "Make the page big (1)") describ
 
 * This page exists on route `/blanko` and contains the header and footer from `1.2.1`. (0.5)
 * This page will display 12 square containers, all spaced equally in a row, centered vertically, in the middle of the page. (3)
-* Each time the component for this screen mounts, it randomly displays one of the 7 strings defined in `src/data/blanko.js`. Each character of the string is displayed in the 12 boxes you've created, except: (5)
+* Each time the component for this screen mounts, it randomly displays one of the 7 strings defined below. Each character of the string is displayed in the 12 boxes you've created, except: (5)
   * 3 randomly chosen non-space characters are replaced with input fields that only allow a single character to be entered (5)
   * When all 3 inputs have been entered, if the entered values are correct then the page will create an `alert` that says `Correct!` before refreshing the screen to start a new game (with another string randomly chosen, and the 3 random inputs cleared). A new game win will be added to the dashboard tally. (2.5)
 * Underneath the list of characters (anywhere below) a reset button exists that when clicked will start the Blanko game again with another randomly chosen string. (2)
+
+The data is 
+```javascript
+export const strs = [
+    'the fat cats',
+    'larger frogs',
+    'banana cakes',
+    'unsw vs usyd',
+    'french toast',
+    'hawaii pizza',
+    'barack obama',
+];
+```
 
 [A short video demonstration of this game can be found here.](https://youtu.be/otedh4_iqyU).
 
