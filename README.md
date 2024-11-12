@@ -137,6 +137,11 @@ This page is a simplified implementation of the game [tetris](https://www.freete
 * While we don't specify many requirements around usability and accessibility, you should take initiative to make your work both usable and accessible to gain the marks in that area.
 * You should ensure that your programs have been tested on the latest version of Google Chrome.
 
+### 1.4. Git Commit Criteria
+
+You will be required to make meaningful commits not longer than 100 lines of code. Failure to do this will result in a penalty.
+
+
 ## 2. Marking Criteria
 
 For each of sections, marks will be awarded according to the following criteria:
